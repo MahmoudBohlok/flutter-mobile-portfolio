@@ -4,9 +4,9 @@
 
 **Senior Flutter Developer · Egypt · Open to remote roles**
 
-I build Android and iOS apps with Flutter and Dart. My work spans 21 published applications, from shopping for oud to booking a chalet. I bring 5+ years in mobile development and a background in native Android to that work. [Connect on LinkedIn](https://www.linkedin.com/in/mahmoud-bohlok-2ba1b2183/).
+I build Android and iOS apps with Flutter and Dart. My work spans 22 published applications, from shopping for oud to booking a chalet. I bring 5+ years in mobile development and a background in native Android to that work. [Connect on LinkedIn](https://www.linkedin.com/in/mahmoud-bohlok-2ba1b2183/).
 
-[All 21 applications](#applications) · [Engineering practice](#engineering-practice) · [Annual activity](#activity)
+[All 22 applications](#applications) · [Engineering practice](#engineering-practice) · [Annual activity](#activity)
 
 ## Applications
 
@@ -219,6 +219,16 @@ Mobile application for Al Rajhi Industrial and Trading Endowment Company, servin
 <a href="https://play.google.com/store/apps/details?id=com.codlop.rajhi"><img src="https://play-lh.googleusercontent.com/A6oqNaI_mR93lVoJ3HMuPWh_F1SJt8Bgdo9BSF0YtFej8KkwqTWn0BLaIk1KZHv8PG7HPUpgankEwYq2iQlsYgc=w526-h296" height="210" alt="AlRajhi on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A-alrajhi/id6760566518"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/dd/e8/e5dde867-c8eb-31e2-9114-35b5dd362c43/5__U00284_U0029.jpg/320x480bb.jpg" height="210" alt="AlRajhi on App Store"></a>
 
 [Google Play](https://play.google.com/store/apps/details?id=com.codlop.rajhi) · [App Store](https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A-alrajhi/id6760566518)
+
+### صديق التاجر · Sadiq Al Tajir
+
+![Sadiq Al Tajir — Real estate marketplace](assets/projects/sadiq-al-tajir.svg)
+
+A real estate app for buying and selling villas, houses and plots of land.
+
+<a href="https://play.google.com/store/apps/details?id=com.codlop.akar"><img src="https://play-lh.googleusercontent.com/TLdSSasctprd6I5yeYdTPOCxwg5qN5RXZvhJ6sjMvD-_ZQgL34mowDuOqWCxyZCRCVO7OGLJ9NtKduQmJdyc5Q=w526-h296" height="210" alt="صديق التاجر on Google Play"></a> &nbsp; <a href="https://apps.apple.com/eg/app/%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6740624981"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/07/5e/9f075e6e-a295-7e97-6676-55d26d5741dc/Simulator_Screenshot_-_iPhone_16_Plus_-_2025-03-03_at_13.38.04.png/320x480bb.jpg" height="210" alt="صديق التاجر on the App Store"></a>
+
+[Google Play](https://play.google.com/store/apps/details?id=com.codlop.akar) · [App Store](https://apps.apple.com/eg/app/%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6740624981)
 
 ## Engineering practice
 

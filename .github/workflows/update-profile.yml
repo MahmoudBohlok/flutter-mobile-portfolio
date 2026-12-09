@@ -1,0 +1,26 @@
+name: Refresh contribution calendar
+on:
+  schedule:
+    - cron: '24 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: portfolio-calendar
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_activity.py
+      - name: Save changed calendar
+        run: |
+          if ! git diff --quiet -- assets/activity.svg; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/activity.svg
+            git commit -m "Refresh contribution calendar"
+            git push
+          fi

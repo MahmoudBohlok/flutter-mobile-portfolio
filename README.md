@@ -86,16 +86,14 @@ Mobile storefront for an established Saudi supplier of cookware, household essen
 
 <a href="https://play.google.com/store/apps/details?id=com.codlop.alsaifco"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Al Saif Co. on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B3%D9%8A%D9%81/id6757854762"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Al Saif Co. on App Store"></a>
 
-### مادن فلورست
-
+### Maden Florist
 ![Maden Florist mobile application showcase](assets/projects/maden-florist.webp)
 
 Digital flower and gift shop for browsing bouquets and selecting occasion-based arrangements and gifts.
 
 <a href="https://play.google.com/store/apps/details?id=com.codlop.madenflorist"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Maden Florist on Google Play"></a>  <a href="https://apps.apple.com/us/app/madenflorist-%D9%85%D8%A7%D8%AF%D9%86-%D9%81%D9%84%D9%88%D8%B1%D8%B3%D8%AA/id1581594134"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Maden Florist on App Store"></a>
 
-### غيمة سحب
-
+### Ghaimat Suhob
 ![Water delivery](assets/projects/ghaimat-suhob.svg)
 
 Medina-based mobile store specializing in chilled bottled water in a range of sizes.
@@ -104,8 +102,7 @@ Medina-based mobile store specializing in chilled bottled water in a range of si
 
 <a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="https://play-lh.googleusercontent.com/1mmRPJrwwbaNIuFqOa_MT8MxqNiMgoA1cStyygmF8XGsSy3qZ56LnG53vh-TuY7fsEgFCH6PAhuFuPQpFx8z=w526-h296" height="210" alt="Ghaimat Suhob on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/ca/07/5fca07d8-5146-77ec-85b2-80c1e2cfd0c7/1__U00281_U0029.jpg/320x480bb.jpg" height="210" alt="Ghaimat Suhob on App Store"></a>
 
-### الفـــــاخره
-
+### Tanfeeth
 ![Alfakhera mobile application showcase](assets/projects/alfakhera.webp)
 
 Luxury menswear and accessories app offering home tailoring requests, product browsing and delivery services.
@@ -128,8 +125,7 @@ Flower and gift ordering app offering occasion-based arrangements and personaliz
 
 <a href="https://play.google.com/store/apps/details?id=com.tatbiqi.gusn"><img src="https://play-lh.googleusercontent.com/-CnD4DQJiKCCNw6-vq6eg9npoGWU-lPZoDKuKRhtD7v0scTB24mn_8KM_Wi7WVvU_5NcAzstZY5hYiEhB2LtQ3c=w526-h296" height="210" alt="Gusn (Ghosn Flowers) on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%BA%D8%B5%D9%86-gusn/id6822750298"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/2b/e4/ce2be4dd-fdb4-32c8-c887-7aea0e88feaf/Simulator_Screenshot_-_iPhone_16_-_2026-10-14_at_23.30.07.png/320x480bb.jpg" height="210" alt="Gusn (Ghosn Flowers) on App Store"></a>
 
-### تنفيذ
-
+### Tanfeeth
 ![Tanfeeth mobile application showcase](assets/projects/tanfeeth.webp)
 
 Chalet rental platform that helps users explore property listings, compare specifications and review photos and prices.
@@ -152,8 +148,7 @@ Discovery and booking platform connecting customers with chalets, restaurants, e
 
 <a href="https://play.google.com/store/apps/details?id=com.codlop.azhala"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Azhala on Google Play"></a>  <a href="https://apps.apple.com/us/app/azhala/id6755613891"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Azhala on App Store"></a>
 
-### آل بسام
-
+### Al Bassam
 ![Al Bassam mobile application showcase](assets/projects/al-bassam.webp)
 
 Community application with a searchable member directory, official announcements, event calendar and instant alerts.

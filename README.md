@@ -6,6 +6,8 @@
 
 I build Flutter and Dart applications for Android and iOS. Over 5+ years in mobile development, I’ve worked on native Android apps and cross-platform products for retail, booking and digital services.
 
+[View the interactive portfolio](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/)
+
 **Get in touch** · [LinkedIn](https://www.linkedin.com/in/mahmoud-bohlok-2ba1b2183/) · [mahmodb29@gmail.com](mailto:mahmodb29@gmail.com) · +20 101 981 9443
 
 [22 featured applications](#applications) · [Experience](#experience) · [Engineering practice](#engineering-practice) · [Annual activity](#activity)

@@ -36,8 +36,6 @@ An audio catalogue for listeners exploring Kuwaiti voices across culture, busine
 
 <a href="https://play.google.com/store/apps/details?id=com.podcast.podcaster"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Kuwait Podcasters on Google Play"></a>  <a href="https://apps.apple.com/us/app/kuwait-podcasters/id6751774595"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Kuwait Podcasters on App Store"></a>
 
-<a href="https://play.google.com/store/apps/details?id=com.podcast.podcaster"><img src="https://play-lh.googleusercontent.com/J-A1izlp_u5fPRgZl_tVoBnVk5n4-Q_qEjRfGl7wcyt-Dlw7KdzJ8kcrY9dJESZCHLh5SQp_Xpz1g5dZMdhq=w526-h296" height="210" alt="Kuwait Podcasters on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/kuwait-podcasters/id6751774595"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/c3/03/bec30391-cf34-99ad-1896-6cdd1c638120/1.png/320x480bb.jpg" height="210" alt="Kuwait Podcasters on App Store"></a>
-
 ### دوباميكافين
 
 ![دوباميكافين mobile application showcase](assets/projects/dupami-caffeine.webp)
@@ -102,8 +100,6 @@ Medina-based mobile store specializing in chilled bottled water in a range of si
 
 <a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="assets/projects/google-play.png" height="60" align="middle" alt="غيمة سحب on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="غيمة سحب on App Store"></a>
 
-<a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="https://play-lh.googleusercontent.com/1mmRPJrwwbaNIuFqOa_MT8MxqNiMgoA1cStyygmF8XGsSy3qZ56LnG53vh-TuY7fsEgFCH6PAhuFuPQpFx8z=w526-h296" height="210" alt="غيمة سحب on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/ca/07/5fca07d8-5146-77ec-85b2-80c1e2cfd0c7/1__U00281_U0029.jpg/320x480bb.jpg" height="210" alt="غيمة سحب on App Store"></a>
-
 ### الفاخره
 
 ![الفاخره mobile application showcase](assets/projects/alfakhera.webp)
@@ -125,8 +121,6 @@ Luxury menswear and accessories app offering home tailoring requests, product br
 Flower and gift ordering app offering occasion-based arrangements and personalized messages.
 
 <a href="https://play.google.com/store/apps/details?id=com.tatbiqi.gusn"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Gusn (Ghosn Flowers) on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D8%B5%D9%86-gusn/id6822750298"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Gusn (Ghosn Flowers) on App Store"></a>
-
-<a href="https://play.google.com/store/apps/details?id=com.tatbiqi.gusn"><img src="https://play-lh.googleusercontent.com/-CnD4DQJiKCCNw6-vq6eg9npoGWU-lPZoDKuKRhtD7v0scTB24mn_8KM_Wi7WVvU_5NcAzstZY5hYiEhB2LtQ3c=w526-h296" height="210" alt="Gusn (Ghosn Flowers) on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%BA%D8%B5%D9%86-gusn/id6822750298"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/2b/e4/ce2be4dd-fdb4-32c8-c887-7aea0e88feaf/Simulator_Screenshot_-_iPhone_16_-_2026-10-14_at_23.30.07.png/320x480bb.jpg" height="210" alt="Gusn (Ghosn Flowers) on App Store"></a>
 
 ### Tanfeeth
 
@@ -175,8 +169,6 @@ Mobile application for Al Rajhi Industrial and Trading Endowment Company, servin
 A real estate app for buying and selling villas, houses and plots of land.
 
 <a href="https://play.google.com/store/apps/details?id=com.codlop.akar"><img src="assets/projects/google-play.png" height="60" align="middle" alt="صديق التاجر · Sadiq Al Tajir on Google Play"></a>  <a href="https://apps.apple.com/eg/app/%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6740624981"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="صديق التاجر · Sadiq Al Tajir on App Store"></a>
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.akar"><img src="https://play-lh.googleusercontent.com/TLdSSasctprd6I5yeYdTPOCxwg5qN5RXZvhJ6sjMvD-_ZQgL34mowDuOqWCxyZCRCVO7OGLJ9NtKduQmJdyc5Q=w526-h296" height="210" alt="صديق التاجر on Google Play"></a> &nbsp; <a href="https://apps.apple.com/eg/app/%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6740624981"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/07/5e/9f075e6e-a295-7e97-6676-55d26d5741dc/Simulator_Screenshot_-_iPhone_16_Plus_-_2025-03-03_at_13.38.04.png/320x480bb.jpg" height="210" alt="صديق التاجر on the App Store"></a>
 
 ### Harth · حارث
 

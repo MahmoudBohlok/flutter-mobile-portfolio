@@ -1,202 +1,28 @@
-[![Preview of Mahmoud Bohlok mobile interactive mobile portfolio](assets/portfolio-preview.png)](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/)
-
-# Mahmoud Mohamed Bohlok
-
-**Senior Flutter Developer · Egypt · Open to remote roles**
-
-I have developed **50+ mobile applications**, including the **22 featured below**. I build Android and iOS apps with Flutter and Dart. Over 5+ years in mobile development, I’ve worked on native Android apps and cross-platform products for retail, booking and digital services.
-
-[View the interactive portfolio](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/)
-
-**Get in touch** · [LinkedIn](https://www.linkedin.com/in/mahmoud-bohlok-2ba1b2183/) · [mahmodb29@gmail.com](mailto:mahmodb29@gmail.com) · +20 101 981 9443
-
-[22 featured applications](#applications) · [Experience](#experience) · [Engineering practice](#engineering-practice) · [Annual activity](#activity)
-
-## Applications
-
-### Dakhoni
-
-![Dakhoni mobile application showcase](assets/projects/dakhoni.webp)
-
-The Dkhoon Emirates fragrance and oud storefront. The Android app has reached **500K+ downloads on Google Play**.
-
-<a href="https://play.google.com/store/apps/details?id=store.zid.dkhoonemirates.zstore"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Dakhoni on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AF%D8%AE%D9%80%D9%80%D9%80%D9%80%D9%88%D9%86%D9%8A/id1566163635"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Dakhoni on App Store"></a>
-
-### The Beauty Secrets
-
-![The Beauty Secrets mobile application showcase](assets/projects/the-beauty-secrets.webp)
-
-Body care and home fragrance in one mobile shop. The Android app has reached **100K+ downloads on Google Play**.
-
-<a href="https://play.google.com/store/apps/details?id=com.snaptec.beautysecret"><img src="assets/projects/google-play.png" height="60" align="middle" alt="The Beauty Secrets on Google Play"></a>  <a href="https://apps.apple.com/us/app/the-beauty-secrets/id1572417061"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="The Beauty Secrets on App Store"></a>
-
-### Kuwait Podcasters
-
-![Audio & culture](assets/projects/kuwait-podcasters.png)
-
-An audio catalogue for listeners exploring Kuwaiti voices across culture, business, wellness and sport.
-
-<a href="https://play.google.com/store/apps/details?id=com.podcast.podcaster"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Kuwait Podcasters on Google Play"></a>  <a href="https://apps.apple.com/us/app/kuwait-podcasters/id6751774595"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Kuwait Podcasters on App Store"></a>
-
-### دوباميكافين
-
-![دوباميكافين mobile application showcase](assets/projects/dupami-caffeine.webp)
-
-Brand app centered on coffee and books, combining specialty coffee culture with reading and personal development.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.dupamistorezid"><img src="assets/projects/google-play.png" height="60" align="middle" alt="دوباميكافين on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AF%D9%88%D8%A8%D8%A7%D9%85%D9%8A%D9%83%D8%A7%D9%81%D9%8A%D9%86/id6764527230"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="دوباميكافين on App Store"></a>
-
-### NAQUA
-
-![NAQUA mobile application showcase](assets/projects/naqua.webp)
-
-Seafood shopping application for fresh fish and shrimp purchases with home delivery.
-
-<a href="https://play.google.com/store/apps/details?id=com.naqua"><img src="assets/projects/google-play.png" height="60" align="middle" alt="NAQUA on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D9%86%D9%82%D9%88%D8%A7-naqua/id1516289127"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="NAQUA on App Store"></a>
-
-### Care Outlet
-
-![Care Outlet mobile application showcase](assets/projects/care-outlet.webp)
-
-Online store for perfumes, cosmetics and personal care products, with multiple payment and shipping choices.
-
-<a href="https://play.google.com/store/apps/details?id=com.appsbunches.careoutletapp"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Care Outlet on Google Play"></a>  <a href="https://apps.apple.com/us/app/care-outlet-%D8%A7%D9%88%D8%AA-%D9%84%D8%AA-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9/id6470715867"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Care Outlet on App Store"></a>
-
-### PROMATE
-
-![PROMATE mobile application showcase](assets/projects/promate.webp)
-
-Technology shopping app featuring a broad gadget and accessories catalog, exclusive offers and multiple checkout payment options.
-
-<a href="https://play.google.com/store/apps/details?id=com.appsbunches.promate"><img src="assets/projects/google-play.png" height="60" align="middle" alt="PROMATE on Google Play"></a>  <a href="https://apps.apple.com/us/app/promate-%D8%A8%D8%B1%D9%88%D9%85%D9%8A%D8%AA/id6499096210"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="PROMATE on App Store"></a>
-
-### ريق النحل
-
-![ريق النحل mobile application showcase](assets/projects/reeq-al-nahl.webp)
-
-Saudi honey retailer’s mobile storefront, offering natural honey sourced from local apiaries.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.reeqalnahl"><img src="assets/projects/google-play.png" height="60" align="middle" alt="ريق النحل on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%86%D8%AD%D9%84/id6756304313"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="ريق النحل on App Store"></a>
-
-### Al Saif Co.
-
-![Al Saif Co. mobile application showcase](assets/projects/al-saif-co.webp)
-
-Mobile storefront for an established Saudi supplier of cookware, household essentials and electrical appliances.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.alsaifco"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Al Saif Co. on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B3%D9%8A%D9%81/id6757854762"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Al Saif Co. on App Store"></a>
-
-### Maden Florist
-
-![Maden Florist mobile application showcase](assets/projects/maden-florist.webp)
-
-Digital flower and gift shop for browsing bouquets and selecting occasion-based arrangements and gifts.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.madenflorist"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Maden Florist on Google Play"></a>  <a href="https://apps.apple.com/us/app/madenflorist-%D9%85%D8%A7%D8%AF%D9%86-%D9%81%D9%84%D9%88%D8%B1%D8%B3%D8%AA/id1581594134"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Maden Florist on App Store"></a>
-
-### غيمة سحب
-
-![Water delivery](assets/projects/ghaimat-suhob.png)
-
-Medina-based mobile store specializing in chilled bottled water in a range of sizes.
-
-<a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="assets/projects/google-play.png" height="60" align="middle" alt="غيمة سحب on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="غيمة سحب on App Store"></a>
-
-### الفاخره
-
-![الفاخره mobile application showcase](assets/projects/alfakhera.webp)
-
-Luxury menswear and accessories app offering home tailoring requests, product browsing and delivery services.
-
-<a href="https://apps.apple.com/us/app/alfakhera/id1317763515"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="الفاخره on App Store"></a>
-
-<details><summary>View another project image</summary>
-
-![الفاخره shopping screens](assets/projects/alfakhera-alternate.webp)
-
-</details>
-
-### Gusn (Ghosn Flowers)
-
-![Floral arrangements](assets/projects/gusn-ghosn-flowers.png)
-
-Flower and gift ordering app offering occasion-based arrangements and personalized messages.
-
-<a href="https://play.google.com/store/apps/details?id=com.tatbiqi.gusn"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Gusn (Ghosn Flowers) on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D8%B5%D9%86-gusn/id6822750298"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Gusn (Ghosn Flowers) on App Store"></a>
-
-### Tanfeeth
-
-![Tanfeeth mobile application showcase](assets/projects/tanfeeth.webp)
-
-Chalet rental platform that helps users explore property listings, compare specifications and review photos and prices.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.tanfiz"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Tanfeeth on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AA%D9%86%D9%81%D9%8A%D8%B0-tanfeeth/id6833424181"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Tanfeeth on App Store"></a>
-
-### Fixdar
-
-![Fixdar mobile application showcase](assets/projects/fixdar.webp)
-
-Home maintenance platform for requesting and tracking plumbing, electrical, carpentry and other repairs, including photo attachments.
-
-<a href="https://play.google.com/store/apps/details?id=sa.fixdar.app"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Fixdar on Google Play"></a>  <a href="https://apps.apple.com/us/app/fixdar/id6833893882"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Fixdar on App Store"></a>
-
-### Azhala
-
-![Azhala mobile application showcase](assets/projects/azhala.webp)
-
-Discovery and booking platform connecting customers with chalets, restaurants, event halls and related service providers.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.azhala"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Azhala on Google Play"></a>  <a href="https://apps.apple.com/us/app/azhala/id6755613891"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Azhala on App Store"></a>
-
-### أل بسام
-
-![أل بسام mobile application showcase](assets/projects/al-bassam.webp)
-
-Community application with a searchable member directory, official announcements, event calendar and instant alerts.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.aalatflutter"><img src="assets/projects/google-play.png" height="60" align="middle" alt="أل بسام on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A2%D9%84-%D8%A8%D8%B3%D8%A7%D9%85/id6745018137"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="أل بسام on App Store"></a>
-
-### AlRajhi
-
-![AlRajhi mobile application showcase](assets/projects/alrajhi.webp)
-
-Mobile application for Al Rajhi Industrial and Trading Endowment Company, serving its industrial and commercial brand presence.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.rajhi"><img src="assets/projects/google-play.png" height="60" align="middle" alt="AlRajhi on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A-alrajhi/id6760566518"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="AlRajhi on App Store"></a>
-
-### صديق التاجر · Sadiq Al Tajir
-
-![Sadiq Al Tajir — Real estate marketplace](assets/projects/sadiq-al-tajir.png)
-
-A real estate app for buying and selling villas, houses and plots of land.
-
-<a href="https://play.google.com/store/apps/details?id=com.codlop.akar"><img src="assets/projects/google-play.png" height="60" align="middle" alt="صديق التاجر · Sadiq Al Tajir on Google Play"></a>  <a href="https://apps.apple.com/eg/app/%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6740624981"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="صديق التاجر · Sadiq Al Tajir on App Store"></a>
-
-### Harth · حارث
-
-![Harth · حارث mobile application showcase](assets/projects/harth.png)
-
-An Arabic-language mobile app for managing everyday transactions.
-
-<a href="https://play.google.com/store/apps/details?id=com.harth.harth"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Harth · حارث on Google Play"></a>
-
-### Darb AlMuslim · درب المسلم
-
-![Darb AlMuslim · درب المسلم mobile application showcase](assets/projects/darb-almuslim.png)
-
-A daily worship companion with prayer times, Quran reading and a Qibla compass.
-
-<a href="https://play.google.com/store/apps/details?id=com.gatetechs.darbalmuslim"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Darb AlMuslim · درب المسلم on Google Play"></a>  <a href="https://apps.apple.com/eg/app/darb-almuslim-%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85/id6479694960"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Darb AlMuslim · درب المسلم on App Store"></a>
-
-### Dr.Mostafa Aboussaad
-
-![Dr.Mostafa Aboussaad mobile application showcase](assets/projects/dr-mostafa-aboussaad.png)
-
-An appointment-booking app for people seeking educational and psychological consultations with Dr. Mostafa Aboussaad.
-
-<a href="https://play.google.com/store/apps/details?id=com.istchrat.app"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Dr.Mostafa Aboussaad on Google Play"></a>  <a href="https://apps.apple.com/eg/app/dr-mostafa-aboussaad/id1629220206"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Dr.Mostafa Aboussaad on App Store"></a>
-
-## Experience
+[![Mahmoud Mohamed Bohlok — Senior Flutter Developer, 50+ apps developed](assets/readme/cover.svg)](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/)
+
+[Interactive portfolio ↗](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/) · [Applications](#applications) · [Experience](#experience) · [Engineering practice](#engineering-practice) · [Activity](#activity) · [Contact](#contact)
+
+<a id="applications"></a>
+
+![Applications](assets/readme/applications.svg)
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/projects/dakhoni.webp"><img src="assets/projects/dakhoni.webp" width="480" alt="Dakhoni mobile application showcase"></a><h3>Dakhoni</h3><p>The Dkhoon Emirates fragrance and oud storefront. The Android app has reached 500K+ downloads on Google Play.</p><a href="https://play.google.com/store/apps/details?id=store.zid.dkhoonemirates.zstore"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Dakhoni on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AF%D8%AE%D9%80%D9%80%D9%80%D9%80%D9%88%D9%86%D9%8A/id1566163635"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Dakhoni on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/the-beauty-secrets.webp"><img src="assets/projects/the-beauty-secrets.webp" width="480" alt="The Beauty Secrets mobile application showcase"></a><h3>The Beauty Secrets</h3><p>Body care and home fragrance in one mobile shop. The Android app has reached 100K+ downloads on Google Play.</p><a href="https://play.google.com/store/apps/details?id=com.snaptec.beautysecret"><img src="assets/projects/google-play.png" height="60" align="middle" alt="The Beauty Secrets on Google Play"></a>  <a href="https://apps.apple.com/us/app/the-beauty-secrets/id1572417061"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="The Beauty Secrets on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/kuwait-podcasters.png"><img src="assets/projects/kuwait-podcasters.png" width="480" alt="Audio &amp; culture"></a><h3>Kuwait Podcasters</h3><p>An audio catalogue for listeners exploring Kuwaiti voices across culture, business, wellness and sport.</p><a href="https://play.google.com/store/apps/details?id=com.podcast.podcaster"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Kuwait Podcasters on Google Play"></a>  <a href="https://apps.apple.com/us/app/kuwait-podcasters/id6751774595"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Kuwait Podcasters on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/dupami-caffeine.webp"><img src="assets/projects/dupami-caffeine.webp" width="480" alt="دوباميكافين mobile application showcase"></a><h3>دوباميكافين</h3><p>Brand app centered on coffee and books, combining specialty coffee culture with reading and personal development.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.dupamistorezid"><img src="assets/projects/google-play.png" height="60" align="middle" alt="دوباميكافين on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AF%D9%88%D8%A8%D8%A7%D9%85%D9%8A%D9%83%D8%A7%D9%81%D9%8A%D9%86/id6764527230"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="دوباميكافين on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/naqua.webp"><img src="assets/projects/naqua.webp" width="480" alt="NAQUA mobile application showcase"></a><h3>NAQUA</h3><p>Seafood shopping application for fresh fish and shrimp purchases with home delivery.</p><a href="https://play.google.com/store/apps/details?id=com.naqua"><img src="assets/projects/google-play.png" height="60" align="middle" alt="NAQUA on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D9%86%D9%82%D9%88%D8%A7-naqua/id1516289127"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="NAQUA on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/care-outlet.webp"><img src="assets/projects/care-outlet.webp" width="480" alt="Care Outlet mobile application showcase"></a><h3>Care Outlet</h3><p>Online store for perfumes, cosmetics and personal care products, with multiple payment and shipping choices.</p><a href="https://play.google.com/store/apps/details?id=com.appsbunches.careoutletapp"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Care Outlet on Google Play"></a>  <a href="https://apps.apple.com/us/app/care-outlet-%D8%A7%D9%88%D8%AA-%D9%84%D8%AA-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9/id6470715867"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Care Outlet on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/promate.webp"><img src="assets/projects/promate.webp" width="480" alt="PROMATE mobile application showcase"></a><h3>PROMATE</h3><p>Technology shopping app featuring a broad gadget and accessories catalog, exclusive offers and multiple checkout payment options.</p><a href="https://play.google.com/store/apps/details?id=com.appsbunches.promate"><img src="assets/projects/google-play.png" height="60" align="middle" alt="PROMATE on Google Play"></a>  <a href="https://apps.apple.com/us/app/promate-%D8%A8%D8%B1%D9%88%D9%85%D9%8A%D8%AA/id6499096210"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="PROMATE on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/reeq-al-nahl.webp"><img src="assets/projects/reeq-al-nahl.webp" width="480" alt="ريق النحل mobile application showcase"></a><h3>ريق النحل</h3><p>Saudi honey retailer’s mobile storefront, offering natural honey sourced from local apiaries.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.reeqalnahl"><img src="assets/projects/google-play.png" height="60" align="middle" alt="ريق النحل on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%86%D8%AD%D9%84/id6756304313"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="ريق النحل on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/al-saif-co.webp"><img src="assets/projects/al-saif-co.webp" width="480" alt="Al Saif Co. mobile application showcase"></a><h3>Al Saif Co.</h3><p>Mobile storefront for an established Saudi supplier of cookware, household essentials and electrical appliances.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.alsaifco"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Al Saif Co. on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B3%D9%8A%D9%81/id6757854762"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Al Saif Co. on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/maden-florist.webp"><img src="assets/projects/maden-florist.webp" width="480" alt="Maden Florist mobile application showcase"></a><h3>Maden Florist</h3><p>Digital flower and gift shop for browsing bouquets and selecting occasion-based arrangements and gifts.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.madenflorist"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Maden Florist on Google Play"></a>  <a href="https://apps.apple.com/us/app/madenflorist-%D9%85%D8%A7%D8%AF%D9%86-%D9%81%D9%84%D9%88%D8%B1%D8%B3%D8%AA/id1581594134"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Maden Florist on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/ghaimat-suhob.png"><img src="assets/projects/ghaimat-suhob.png" width="480" alt="Water delivery"></a><h3>غيمة سحب</h3><p>Medina-based mobile store specializing in chilled bottled water in a range of sizes.</p><a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="assets/projects/google-play.png" height="60" align="middle" alt="غيمة سحب on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="غيمة سحب on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/alfakhera.webp"><img src="assets/projects/alfakhera.webp" width="480" alt="الفاخره mobile application showcase"></a><h3>الفاخره</h3><p>Luxury menswear and accessories app offering home tailoring requests, product browsing and delivery services.</p><a href="https://apps.apple.com/us/app/alfakhera/id1317763515"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="الفاخره on App Store"></a><p><a href="assets/projects/alfakhera-alternate.webp">View another project image</a></p></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/gusn-ghosn-flowers.png"><img src="assets/projects/gusn-ghosn-flowers.png" width="480" alt="Floral arrangements"></a><h3>Gusn (Ghosn Flowers)</h3><p>Flower and gift ordering app offering occasion-based arrangements and personalized messages.</p><a href="https://play.google.com/store/apps/details?id=com.tatbiqi.gusn"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Gusn (Ghosn Flowers) on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D8%B5%D9%86-gusn/id6822750298"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Gusn (Ghosn Flowers) on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/tanfeeth.webp"><img src="assets/projects/tanfeeth.webp" width="480" alt="Tanfeeth mobile application showcase"></a><h3>Tanfeeth</h3><p>Chalet rental platform that helps users explore property listings, compare specifications and review photos and prices.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.tanfiz"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Tanfeeth on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AA%D9%86%D9%81%D9%8A%D8%B0-tanfeeth/id6833424181"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Tanfeeth on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/fixdar.webp"><img src="assets/projects/fixdar.webp" width="480" alt="Fixdar mobile application showcase"></a><h3>Fixdar</h3><p>Home maintenance platform for requesting and tracking plumbing, electrical, carpentry and other repairs, including photo attachments.</p><a href="https://play.google.com/store/apps/details?id=sa.fixdar.app"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Fixdar on Google Play"></a>  <a href="https://apps.apple.com/us/app/fixdar/id6833893882"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Fixdar on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/azhala.webp"><img src="assets/projects/azhala.webp" width="480" alt="Azhala mobile application showcase"></a><h3>Azhala</h3><p>Discovery and booking platform connecting customers with chalets, restaurants, event halls and related service providers.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.azhala"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Azhala on Google Play"></a>  <a href="https://apps.apple.com/us/app/azhala/id6755613891"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Azhala on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/al-bassam.webp"><img src="assets/projects/al-bassam.webp" width="480" alt="أل بسام mobile application showcase"></a><h3>أل بسام</h3><p>Community application with a searchable member directory, official announcements, event calendar and instant alerts.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.aalatflutter"><img src="assets/projects/google-play.png" height="60" align="middle" alt="أل بسام on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A2%D9%84-%D8%A8%D8%B3%D8%A7%D9%85/id6745018137"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="أل بسام on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/alrajhi.webp"><img src="assets/projects/alrajhi.webp" width="480" alt="AlRajhi mobile application showcase"></a><h3>AlRajhi</h3><p>Mobile application for Al Rajhi Industrial and Trading Endowment Company, serving its industrial and commercial brand presence.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.rajhi"><img src="assets/projects/google-play.png" height="60" align="middle" alt="AlRajhi on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A-alrajhi/id6760566518"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="AlRajhi on App Store"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/sadiq-al-tajir.png"><img src="assets/projects/sadiq-al-tajir.png" width="480" alt="Sadiq Al Tajir — Real estate marketplace"></a><h3>صديق التاجر · Sadiq Al Tajir</h3><p>A real estate app for buying and selling villas, houses and plots of land.</p><a href="https://play.google.com/store/apps/details?id=com.codlop.akar"><img src="assets/projects/google-play.png" height="60" align="middle" alt="صديق التاجر · Sadiq Al Tajir on Google Play"></a>  <a href="https://apps.apple.com/eg/app/%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6740624981"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="صديق التاجر · Sadiq Al Tajir on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/harth.png"><img src="assets/projects/harth.png" width="480" alt="Harth · حارث mobile application showcase"></a><h3>Harth · حارث</h3><p>An Arabic-language mobile app for managing everyday transactions.</p><a href="https://play.google.com/store/apps/details?id=com.harth.harth"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Harth · حارث on Google Play"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/projects/darb-almuslim.png"><img src="assets/projects/darb-almuslim.png" width="480" alt="Darb AlMuslim · درب المسلم mobile application showcase"></a><h3>Darb AlMuslim · درب المسلم</h3><p>A daily worship companion with prayer times, Quran reading and a Qibla compass.</p><a href="https://play.google.com/store/apps/details?id=com.gatetechs.darbalmuslim"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Darb AlMuslim · درب المسلم on Google Play"></a>  <a href="https://apps.apple.com/eg/app/darb-almuslim-%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85/id6479694960"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Darb AlMuslim · درب المسلم on App Store"></a></td><td width="50%" valign="top"><a href="assets/projects/dr-mostafa-aboussaad.png"><img src="assets/projects/dr-mostafa-aboussaad.png" width="480" alt="Dr.Mostafa Aboussaad mobile application showcase"></a><h3>Dr.Mostafa Aboussaad</h3><p>An appointment-booking app for people seeking educational and psychological consultations with Dr. Mostafa Aboussaad.</p><a href="https://play.google.com/store/apps/details?id=com.istchrat.app"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Dr.Mostafa Aboussaad on Google Play"></a>  <a href="https://apps.apple.com/eg/app/dr-mostafa-aboussaad/id1629220206"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Dr.Mostafa Aboussaad on App Store"></a></td></tr>
+</table>
+
+<a id="experience"></a>
+
+![Experience](assets/readme/experience.svg)
 
 **Mobile Developer (Flutter) | CODLOP** · Aug 2021 – Present
 
@@ -210,7 +36,9 @@ An appointment-booking app for people seeking educational and psychological cons
 
 - Developed native Android apps using MVVM, REST APIs and local storage. Integrated maps and real-time features.
 
-## Engineering practice
+<a id="engineering-practice"></a>
+
+![Engineering practice](assets/readme/engineering-practice.svg)
 
 At CODLOP, I turn product designs into responsive interfaces and connect them to the services they depend on.
 
@@ -221,8 +49,16 @@ At CODLOP, I turn product designs into responsive interfaces and connect them to
 | Integration | REST APIs and third-party SDKs, including experience with maps and real-time features. |
 | Quality | Unit, widget and integration testing. AI coding assistants support my debugging, refactoring and test drafting. |
 
-## Activity
+<a id="activity"></a>
+
+![Activity](assets/readme/activity.svg)
 
 ![GitHub contributions over the last 365 days, grouped by week. Darker cells indicate higher activity.](assets/activity.svg)
 
 [Browse public repositories](https://github.com/MahmoudBohlok?tab=repositories&type=public) · [Explore the live contribution calendar](https://github.com/MahmoudBohlok#year-list-container)
+
+<a id="contact"></a>
+
+![Contact](assets/readme/contact.svg)
+
+**Get in touch** · [LinkedIn](https://www.linkedin.com/in/mahmoud-bohlok-2ba1b2183/) · [mahmodb29@gmail.com](mailto:mahmodb29@gmail.com) · +20 101 981 9443

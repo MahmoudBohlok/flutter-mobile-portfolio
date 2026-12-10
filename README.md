@@ -1,10 +1,10 @@
-![Mahmoud Mohamed Bohlok, Senior Flutter Developer](assets/hero.svg)
+[![Preview of Mahmoud Bohlok mobile interactive mobile portfolio](assets/portfolio-preview.png)](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/)
 
 # Mahmoud Mohamed Bohlok
 
 **Senior Flutter Developer · Egypt · Open to remote roles**
 
-I build Flutter and Dart applications for Android and iOS. Over 5+ years in mobile development, I’ve worked on native Android apps and cross-platform products for retail, booking and digital services.
+I have developed **50+ mobile applications**, including the **22 featured below**. I build Android and iOS apps with Flutter and Dart. Over 5+ years in mobile development, I’ve worked on native Android apps and cross-platform products for retail, booking and digital services.
 
 [View the interactive portfolio](https://mahmoudbohlok.github.io/flutter-mobile-portfolio/)
 

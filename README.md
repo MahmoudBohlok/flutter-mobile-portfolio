@@ -30,7 +30,7 @@ Body care and home fragrance in one mobile shop. The Android app has reached **1
 
 ### Kuwait Podcasters
 
-![Audio & culture](assets/projects/kuwait-podcasters.svg)
+![Audio & culture](assets/projects/kuwait-podcasters.png)
 
 An audio catalogue for listeners exploring Kuwaiti voices across culture, business, wellness and sport.
 
@@ -38,13 +38,13 @@ An audio catalogue for listeners exploring Kuwaiti voices across culture, busine
 
 <a href="https://play.google.com/store/apps/details?id=com.podcast.podcaster"><img src="https://play-lh.googleusercontent.com/J-A1izlp_u5fPRgZl_tVoBnVk5n4-Q_qEjRfGl7wcyt-Dlw7KdzJ8kcrY9dJESZCHLh5SQp_Xpz1g5dZMdhq=w526-h296" height="210" alt="Kuwait Podcasters on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/kuwait-podcasters/id6751774595"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/c3/03/bec30391-cf34-99ad-1896-6cdd1c638120/1.png/320x480bb.jpg" height="210" alt="Kuwait Podcasters on App Store"></a>
 
-### Dupami Caffeine
+### دوباميكافين
 
-![Dupami Caffeine mobile application showcase](assets/projects/dupami-caffeine.webp)
+![دوباميكافين mobile application showcase](assets/projects/dupami-caffeine.webp)
 
 Brand app centered on coffee and books, combining specialty coffee culture with reading and personal development.
 
-<a href="https://play.google.com/store/apps/details?id=com.codlop.dupamistorezid"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Dupami Caffeine on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AF%D9%88%D8%A8%D8%A7%D9%85%D9%8A%D9%83%D8%A7%D9%81%D9%8A%D9%86/id6764527230"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Dupami Caffeine on App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.codlop.dupamistorezid"><img src="assets/projects/google-play.png" height="60" align="middle" alt="دوباميكافين on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%AF%D9%88%D8%A8%D8%A7%D9%85%D9%8A%D9%83%D8%A7%D9%81%D9%8A%D9%86/id6764527230"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="دوباميكافين on App Store"></a>
 
 ### NAQUA
 
@@ -70,13 +70,13 @@ Technology shopping app featuring a broad gadget and accessories catalog, exclus
 
 <a href="https://play.google.com/store/apps/details?id=com.appsbunches.promate"><img src="assets/projects/google-play.png" height="60" align="middle" alt="PROMATE on Google Play"></a>  <a href="https://apps.apple.com/us/app/promate-%D8%A8%D8%B1%D9%88%D9%85%D9%8A%D8%AA/id6499096210"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="PROMATE on App Store"></a>
 
-### Reeq Al Nahl
+### ريق النحل
 
-![Reeq Al Nahl mobile application showcase](assets/projects/reeq-al-nahl.webp)
+![ريق النحل mobile application showcase](assets/projects/reeq-al-nahl.webp)
 
 Saudi honey retailer’s mobile storefront, offering natural honey sourced from local apiaries.
 
-<a href="https://play.google.com/store/apps/details?id=com.codlop.reeqalnahl"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Reeq Al Nahl on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%86%D8%AD%D9%84/id6756304313"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Reeq Al Nahl on App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.codlop.reeqalnahl"><img src="assets/projects/google-play.png" height="60" align="middle" alt="ريق النحل on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%86%D8%AD%D9%84/id6756304313"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="ريق النحل on App Store"></a>
 
 ### Al Saif Co.
 
@@ -94,33 +94,33 @@ Digital flower and gift shop for browsing bouquets and selecting occasion-based 
 
 <a href="https://play.google.com/store/apps/details?id=com.codlop.madenflorist"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Maden Florist on Google Play"></a>  <a href="https://apps.apple.com/us/app/madenflorist-%D9%85%D8%A7%D8%AF%D9%86-%D9%81%D9%84%D9%88%D8%B1%D8%B3%D8%AA/id1581594134"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Maden Florist on App Store"></a>
 
-### Ghaimat Suhob
+### غيمة سحب
 
-![Water delivery](assets/projects/ghaimat-suhob.svg)
+![Water delivery](assets/projects/ghaimat-suhob.png)
 
 Medina-based mobile store specializing in chilled bottled water in a range of sizes.
 
-<a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Ghaimat Suhob on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Ghaimat Suhob on App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="assets/projects/google-play.png" height="60" align="middle" alt="غيمة سحب on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="غيمة سحب on App Store"></a>
 
-<a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="https://play-lh.googleusercontent.com/1mmRPJrwwbaNIuFqOa_MT8MxqNiMgoA1cStyygmF8XGsSy3qZ56LnG53vh-TuY7fsEgFCH6PAhuFuPQpFx8z=w526-h296" height="210" alt="Ghaimat Suhob on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/ca/07/5fca07d8-5146-77ec-85b2-80c1e2cfd0c7/1__U00281_U0029.jpg/320x480bb.jpg" height="210" alt="Ghaimat Suhob on App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.matajer.matajerk99kw251mf99bu3"><img src="https://play-lh.googleusercontent.com/1mmRPJrwwbaNIuFqOa_MT8MxqNiMgoA1cStyygmF8XGsSy3qZ56LnG53vh-TuY7fsEgFCH6PAhuFuPQpFx8z=w526-h296" height="210" alt="غيمة سحب on Google Play"></a> &nbsp; <a href="https://apps.apple.com/us/app/%D8%BA%D9%8A%D9%85%D8%A9-%D8%B3%D8%AD%D8%A8/id6478853641"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/ca/07/5fca07d8-5146-77ec-85b2-80c1e2cfd0c7/1__U00281_U0029.jpg/320x480bb.jpg" height="210" alt="غيمة سحب on App Store"></a>
 
-### Alfakhera
+### الفاخره
 
-![Alfakhera mobile application showcase](assets/projects/alfakhera.webp)
+![الفاخره mobile application showcase](assets/projects/alfakhera.webp)
 
 Luxury menswear and accessories app offering home tailoring requests, product browsing and delivery services.
 
-<a href="https://apps.apple.com/us/app/alfakhera/id1317763515"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Alfakhera on App Store"></a>
+<a href="https://apps.apple.com/us/app/alfakhera/id1317763515"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="الفاخره on App Store"></a>
 
 <details><summary>View another project image</summary>
 
-![Alfakhera shopping screens](assets/projects/alfakhera-alternate.webp)
+![الفاخره shopping screens](assets/projects/alfakhera-alternate.webp)
 
 </details>
 
 ### Gusn (Ghosn Flowers)
 
-![Floral arrangements](assets/projects/gusn-ghosn-flowers.svg)
+![Floral arrangements](assets/projects/gusn-ghosn-flowers.png)
 
 Flower and gift ordering app offering occasion-based arrangements and personalized messages.
 
@@ -152,13 +152,13 @@ Discovery and booking platform connecting customers with chalets, restaurants, e
 
 <a href="https://play.google.com/store/apps/details?id=com.codlop.azhala"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Azhala on Google Play"></a>  <a href="https://apps.apple.com/us/app/azhala/id6755613891"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Azhala on App Store"></a>
 
-### Al Bassam
+### أل بسام
 
-![Al Bassam mobile application showcase](assets/projects/al-bassam.webp)
+![أل بسام mobile application showcase](assets/projects/al-bassam.webp)
 
 Community application with a searchable member directory, official announcements, event calendar and instant alerts.
 
-<a href="https://play.google.com/store/apps/details?id=com.codlop.aalatflutter"><img src="assets/projects/google-play.png" height="60" align="middle" alt="Al Bassam on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A2%D9%84-%D8%A8%D8%B3%D8%A7%D9%85/id6745018137"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="Al Bassam on App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.codlop.aalatflutter"><img src="assets/projects/google-play.png" height="60" align="middle" alt="أل بسام on Google Play"></a>  <a href="https://apps.apple.com/us/app/%D8%A2%D9%84-%D8%A8%D8%B3%D8%A7%D9%85/id6745018137"><img src="assets/projects/app-store.svg" height="40" align="middle" alt="أل بسام on App Store"></a>
 
 ### AlRajhi
 
@@ -170,7 +170,7 @@ Mobile application for Al Rajhi Industrial and Trading Endowment Company, servin
 
 ### صديق التاجر · Sadiq Al Tajir
 
-![Sadiq Al Tajir — Real estate marketplace](assets/projects/sadiq-al-tajir.svg)
+![Sadiq Al Tajir — Real estate marketplace](assets/projects/sadiq-al-tajir.png)
 
 A real estate app for buying and selling villas, houses and plots of land.
 
